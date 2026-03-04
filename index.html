@@ -1,90 +1,124 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Shannuh Edits Studio</title>
+  <title>Shannuh Edits</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
   <style>
 
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      background: #000;
+      font-family: 'Inter', sans-serif;
+      background: #0d0d0d;
       color: white;
-      text-align: center;
+      scroll-behavior: smooth;
     }
 
-    h1, h2, h3 {
-      margin: 0;
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      backdrop-filter: blur(15px);
+      background: rgba(0,0,0,0.6);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      z-index: 1000;
     }
 
-    section {
-      padding: 80px 20px;
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
     }
 
+    nav a:hover {
+      color: gold;
+    }
+
+    /* HERO */
     .hero {
       height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      background: linear-gradient(to bottom, #000, #111);
+      text-align: center;
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+      padding: 20px;
     }
 
     .hero h1 {
-      font-size: 55px;
+      font-size: 65px;
+      font-weight: 800;
       letter-spacing: 3px;
     }
 
     .hero p {
       margin-top: 20px;
-      font-size: 20px;
-      color: #aaa;
+      font-size: 22px;
+      color: #bbb;
     }
 
     .btn {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 14px 35px;
-      border-radius: 30px;
-      background: gold;
+      margin-top: 40px;
+      padding: 15px 40px;
+      border-radius: 40px;
+      background: linear-gradient(45deg, gold, orange);
       color: black;
       text-decoration: none;
-      font-weight: bold;
+      font-weight: 600;
       transition: 0.3s;
     }
 
     .btn:hover {
-      background: #ffd700;
-      transform: scale(1.05);
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 120px 40px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 45px;
+      margin-bottom: 50px;
     }
 
     .grid {
       display: grid;
-      gap: 25px;
-      max-width: 1000px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
       margin: auto;
     }
 
     .card {
-      background: #111;
-      padding: 30px;
-      border-radius: 20px;
-      transition: 0.3s;
+      background: #141414;
+      padding: 50px 30px;
+      border-radius: 25px;
+      transition: 0.4s;
     }
 
     .card:hover {
-      background: #1a1a1a;
-      transform: translateY(-8px);
+      transform: translateY(-12px);
+      background: #1f1f1f;
     }
 
     footer {
-      background: #111;
-      padding: 40px 20px;
-      color: #777;
-    }
-
-    a {
-      color: inherit;
+      padding: 60px;
+      text-align: center;
+      background: #000;
+      color: #666;
     }
 
   </style>
@@ -92,98 +126,66 @@
 
 <body>
 
-<!-- HERO -->
+<nav>
+  <div><strong>🎬 Shannuh Edits</strong></div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Works</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
 <div class="hero">
-  <h1>🎬 SHANNUH EDITS STUDIO</h1>
-  <p>✨ We Design. We Edit. We Create Impact.</p>
-  <a class="btn" href="https://wa.me/918501093179" target="_blank">🚀 Start Your Project</a>
+  <h1>SHANNUH EDITS STUDIO</h1>
+  <p>We Design. We Edit. We Create Impact.</p>
+  <a class="btn" href="https://wa.me/918501093179" target="_blank">Start Your Project 🚀</a>
 </div>
 
-<!-- SERVICES -->
-<section>
-  <h2>💼 Our Services</h2>
+<section id="services">
+  <h2>Our Services 💼</h2>
   <div class="grid">
-
     <div class="card">🎬 Cinematic Video Editing</div>
-    <div class="card">📸 Professional Photo Editing</div>
+    <div class="card">📸 Premium Photo Editing</div>
     <div class="card">🖼 YouTube Thumbnails</div>
-    <div class="card">🎉 Birthday Posters & Edits</div>
+    <div class="card">🎉 Posters & Birthday Edits</div>
     <div class="card">🌐 Website Designing</div>
-
   </div>
 </section>
 
-<!-- PORTFOLIO -->
-<section>
-  <h2>🎥 Our Creative Works</h2>
+<section id="portfolio">
+  <h2>Our Works 🎥</h2>
   <div class="grid">
-
-    <div class="card">
-      🎬 Featured Video Projects<br><br>
-      (Your video samples will appear here)
-    </div>
-
-    <div class="card">
-      📸 Photo Editing Samples<br><br>
-      (Before & After previews)
-    </div>
-
-    <div class="card">
-      🖼 Thumbnail & Poster Designs<br><br>
-      (Creative design showcase)
-    </div>
-
+    <div class="card">🎬 Video Projects Showcase</div>
+    <div class="card">📸 Photo Editing Samples</div>
+    <div class="card">🖼 Thumbnail Designs</div>
   </div>
 </section>
 
-<!-- YOUTUBE CHANNELS -->
 <section>
-  <h2>📺 Our YouTube Channels</h2>
+  <h2>Our YouTube Channels 📺</h2>
   <div class="grid">
-
     <div class="card">
-      <h3>🎬 Shannu Edits</h3>
-      <p>Cinematic edits & creative storytelling.</p>
-      <a class="btn" href="https://youtube.com/@shannu_edits2003" target="_blank">Visit Channel 🚀</a>
+      🎬 Shannu Edits<br><br>
+      <a class="btn" href="https://youtube.com/@shannu_edits2003" target="_blank">Visit Channel</a>
     </div>
-
     <div class="card">
-      <h3>🔥 IncogX2003</h3>
-      <p>Experimental edits & unique creative content.</p>
-      <a class="btn" href="https://youtube.com/@incogX2003" target="_blank">Visit Channel 🚀</a>
+      🔥 IncogX2003<br><br>
+      <a class="btn" href="https://youtube.com/@incogX2003" target="_blank">Visit Channel</a>
     </div>
-
   </div>
 </section>
 
-<!-- WHY CHOOSE US -->
-<section>
-  <h2>⭐ Why Choose Us</h2>
-  <div class="grid">
-
-    <div class="card">🎨 Creative Vision</div>
-    <div class="card">⚡ Fast Delivery</div>
-    <div class="card">💰 Affordable Pricing</div>
-    <div class="card">✨ Premium Quality Output</div>
-
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section>
-  <h2>📞 Contact Us</h2>
+<section id="contact">
+  <h2>Contact Us 📞</h2>
   <p>
     💬 <a href="https://wa.me/918501093179" target="_blank">WhatsApp</a><br><br>
     📸 <a href="https://instagram.com/shannu_edits2003" target="_blank">Instagram</a><br><br>
     📧 <a href="mailto:shannuh2003@gmail.com">shannuh2003@gmail.com</a>
   </p>
-  <p style="margin-top:30px; font-size:18px; color:#ccc;">
-    ✨ Let’s Turn Your Vision Into Reality.
-  </p>
 </section>
 
 <footer>
-  © 2026 Shannuh Edits Studio. All Rights Reserved.
+  © 2026 Shannuh Edits. All Rights Reserved.
 </footer>
 
 </body>
